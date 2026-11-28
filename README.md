@@ -40,6 +40,6 @@ I build distributed and data-oriented systems where consistency, throughput, and
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="42" />
 </p>
 
-![Most Used Languages](https://language-count.joaopdias.dev.br/?username=Joaopdiasventura&langs_count=4&card_width=450)
+![Most Used Languages](https://language-count.joaopdias.dev.br/?username=Joaopdiasventura&langs_count=3&card_width=800)
 
 </div>
