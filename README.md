@@ -1,45 +1,14 @@
-<div align="center">
-
-<img src="./public/assets/icon.svg" width="84" />
-
-# João Paulo Dias Ventura
-
-**Distributed systems engineer building data-intensive applications with transactional rigor**
-
-<a href="https://joaopdias.dev.br/en">Portfolio</a>
-&nbsp;&middot;&nbsp;
-<a href="https://www.linkedin.com/in/joaopdias-dev/">LinkedIn</a>
-&nbsp;&middot;&nbsp;
-<a href="mailto:joaopdias.dev@gmail.com">Email</a>
-
-</div>
-
-## About
-
-I build distributed and data-oriented systems where consistency, throughput, and recovery behavior are explicit design concerns. My scope has grown from frontend performance, authentication flows, and SSR delivery into high-volume ingestion pipelines, event-driven real-time systems, and cloud-backed financial automation, with direct involvement in architecture decisions, pattern definition, and system evolution at production scale.
-
-## Impact
-
-- `R$1M per month` automated in an insurance billing flow with transactional traceability.
-- `Days to minutes` reduction in manual operational processing through flow-oriented automation.
-- `+16GB` of television media data processed through ingestion and transformation pipelines.
-- `1.23 GiB/s` measured throughput on a `9.77 GiB` benchmark with deterministic archive behavior.
-
-## Core Technologies
-
-<div align="center">
-
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" width="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" width="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="42" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="42" />
+<a href="https://joaopdias.dev.br">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile/profile-mobile.svg" />
+  <img src="./assets/profile/profile.svg" width="880" alt="I’m a Full Stack Software Engineer based in São Paulo, Brazil. I build across frontend, backend, data and cloud infrastructure, with a focus on consistency, performance and clear architecture. I study Artificial Intelligence at FIAP and work with LLMs and RAG. I share what I learn through mentoring, code reviews and talks." />
+</picture>
+</a>
 </p>
 
-![Most Used Languages](https://language-count.joaopdias.dev.br/?username=Joaopdiasventura&langs_count=3&card_width=800)
-
-</div>
+<p align="center">
+<a href="https://joaopdias.dev.br"><img src="./assets/profile/contact-portfolio.svg" width="270" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/joaopdias-dev/"><img src="./assets/profile/contact-linkedin.svg" width="270" alt="LinkedIn" /></a>
+<a href="mailto:joaopdias.dev@gmail.com"><img src="./assets/profile/contact-email.svg" width="270" alt="Let’s talk" /></a>
+</p>
